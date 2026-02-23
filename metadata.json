@@ -1,0 +1,7 @@
+{
+  "name": "Gemini 轉錄工具",
+  "description": "能夠通過即時錄音，或上傳轉錄錄音檔成文字稿，辨識並標記錄音中的每位說話者，自動生成會議摘要與待辦事項，並匯出 Word 文檔。",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
